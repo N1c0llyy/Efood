@@ -1,46 +1,49 @@
-# Getting Started with Create React App
+# Começando com Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Este projeto foi criado utilizando o [Create React App](https://github.com/facebook/create-react-app).
 
-## Available Scripts
+## Scripts disponíveis
 
-In the project directory, you can run:
+No diretório do projeto, você pode executar os seguintes comandos:
 
 ### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+Inicia a aplicação em modo de desenvolvimento.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+Acesse [http://localhost:3000](http://localhost:3000) para visualizar a aplicação no navegador.
+
+A página será recarregada automaticamente sempre que você fizer alterações no código. Possíveis erros de lint também serão exibidos no console.
 
 ### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Inicia o executor de testes em modo interativo.
+
+Para mais informações, consulte a [documentação sobre execução de testes](https://facebook.github.io/create-react-app/docs/running-tests).
 
 ### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Cria uma versão otimizada da aplicação para produção na pasta `build`.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+O projeto é compilado e otimizado para obter um melhor desempenho em produção. Os arquivos são minificados e recebem identificadores únicos.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Após a execução desse comando, a aplicação estará pronta para ser publicada.
+
+Para mais informações, consulte a [documentação sobre deploy](https://facebook.github.io/create-react-app/docs/deployment).
 
 ### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+> **Atenção:** esta é uma operação irreversível. Depois de executar `eject`, não é possível voltar atrás!
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Esse comando permite remover a configuração padrão do Create React App e ter controle completo sobre as ferramentas utilizadas no projeto.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+Ao executar `eject`, todos os arquivos de configuração e dependências relacionadas ao processo de build, como **Webpack, Babel e ESLint**, serão copiados para o projeto.
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+Os demais comandos continuarão funcionando normalmente, mas passarão a utilizar as configurações copiadas, permitindo que você faça personalizações mais avançadas.
 
-## Learn More
+Na maioria dos casos, não é necessário utilizar o `eject`. A configuração padrão do Create React App já atende bem projetos de pequeno e médio porte.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Saiba mais
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Para saber mais sobre o Create React App, consulte a [documentação oficial](https://facebook.github.io/create-react-app/docs/getting-started).
+
+Para aprender mais sobre React, acesse a [documentação oficial do React](https://reactjs.org/).
